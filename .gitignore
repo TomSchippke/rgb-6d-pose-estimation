@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets and 3D models (local only)
+/data/
+/models/
+/models_eval/
+.DS_Store
